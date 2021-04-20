@@ -102,7 +102,7 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
   ```
 ![copy key](https://user-images.githubusercontent.com/54450458/115446987-40805880-a218-11eb-9ca6-2eddc963a1b0.PNG)
 
- - **N.B** vous pouvez utilser les noms de les machine au lieu de ces adresses à condition les rensignés déja dans le fichie `/etc/hosts` de chaque machine
+ - **N.B** vous pouvez utilser les noms de les machine au lieu de ces adresses à condition les renseignés déjà dans le fichier `/etc/hosts` de chaque machine
 - maintenant on peut accéder au machine cloud sans mot de passe , taper `exit`pour retournerez 
    ![acces](https://user-images.githubusercontent.com/54450458/115447490-dc11c900-a218-11eb-92f7-47529874b3be.PNG)
 
