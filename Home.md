@@ -6,7 +6,9 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
 
 1. **Changer le nom des machines**  :
 
-   Pour changer le nom d'une machines on modifie les fichiers `/etc/hostname` (le nom de la machine local ) `/etc/hosts` (la machine local et distant ,mapping de nom et adresses IP) on va nommer une Machine **cloud** et l'autre **client** .
+   Pour changer le nom d'une machines on modifie les fichiers : 
+   * `/etc/hostname` (le nom de la machine local ) 
+   * `/etc/hosts` (la machine local et distant ,mapping de nom et adresses IP) on va nommer une Machine **cloud** et l'autre **client** .
 
    La commande utilisée pour modifier  :
 
