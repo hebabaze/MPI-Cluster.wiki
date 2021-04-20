@@ -39,14 +39,18 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
 
       ``` shell
       $ sudo adduser mpuser
+      $ sudo usermod mpuser -G sudo
       ```
-
-
       sur **client** :
 
      ``` shell
       $ sudo adduser mpuser
+      $ sudo usermod mpuser -G sudo
      ```
+    * Se connecter avec le compte **mpuser** sur les deux machines **cloud** et **client** avec la commande suivante : 
+    ``` 
+    $ su mpuser
+    ```
  
 4. **Installation de ssh :**
 
