@@ -21,8 +21,7 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
    ``` shell
     $ hostname
    ```
-
-   2 **Vérification de la connectivité entre les deux Machine :**
+ 2. **Vérification de la connectivité entre les deux Machine :**
 
    - vérification des adresses IP :soit avec la commande `# ifconfig` ou `# ip a`
 
@@ -32,7 +31,7 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
 
      iiiiiiiiiiiiiiiiiiiiiiiiiimg 0
 
-   3. **Création d'utilisateur :**
+ 3. **Création d'utilisateur :**
 
       dans les deux machines on va créer un utilisateur avec le même identifiant  avec la commande suivante en assignant un mot de passe après la commande :
 
@@ -48,10 +47,12 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
      ``` shell
       $ sudo adduser mpuser
      ```
+ 
+4. **Installation de ssh :**
 
-   4. **Installation de ssh :**
+      - La communication entre les deux machines sera établie via ssh alors pour installer ssh 
 
-      - La communication entre les deux machines sera établie via ssh alors pour installer ssh on va suivre les commandes suivantes sur les deux machines **cloud** et **client** :
+        on va suivre les commandes suivantes sur les deux machines **cloud** et **client** :
 
       ```shell
       $ sudo apt update
@@ -77,5 +78,3 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
       ```shell
       $ sudo ufw allow ssh
       ```
-
-​      
