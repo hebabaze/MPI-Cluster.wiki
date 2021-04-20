@@ -82,3 +82,43 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
       ```shell
       $ sudo ufw allow ssh
       ```
+5. **configuration de ssh sécurité :**
+
+- Sur la machine **cloud** générer les clés et les copier vers client  (IP_Client dans mon cas : 192.168.1.106)
+
+  ```shell
+  $ ssh-keygen -t dsa
+  ```
+
+  - tapez entrée pour laisser les paramètres par défaut
+
+  ssh0
+
+  ```shell
+  $ ssh-copy-id 192.168.1.106
+  ```
+
+  ssh1
+
+ ```shell
+ $ eval  ssh-agent
+ ```
+
+  ```shell
+  $ ssh-add ~/.ssh/id_dsa
+  ```
+
+ssh3
+
+- Sur la machine **client** générer les clés et les copier vers cloud (IP_Cloud dans mon cas : 192.168.1.107 :
+
+  répéter presque les même étapes précédentes 
+
+  ```shell
+  $ ssh-keygen -t dsa
+  $ ssh-copy-id 192.168.1.107
+  $ eval `ssh-agent`
+  $ ssh-add ~/.ssh/id_dsa
+  ```
+
+  
