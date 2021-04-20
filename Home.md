@@ -10,7 +10,7 @@ Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation
    * `/etc/hostname` (le nom de la machine local ) 
    * `/etc/hosts` (la machine local et distant ,mapping de nom et adresses IP) on va nommer une Machine **cloud** et l'autre **client** .
 
-   La commande utilisée pour modifier  :
+   Les commandes utilisée pour la modification des Fichiers  :
 
     ``` shell
     $ sudo nano /etc/hostname
