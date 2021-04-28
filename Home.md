@@ -1,8 +1,12 @@
 # Mise en Place d'une Cluster MPI
 
-Dans notre cas on vas utiliser deux machines virtuels  sous VMware Workstation 
+Dans notre cas on vas utiliser deux machines virtuels qui exécutent ubutnu 18.04 sous VMware Workstation 
 
 ### Étape 1 : Configuration des Machines 
+0. **Installation de MPI** : 
+ ```
+sudo apt install libopenmpi-dev
+```
 
 1. **Changer le nom des machines**  :
 
